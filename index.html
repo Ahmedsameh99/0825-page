@@ -60,6 +60,7 @@ html,body{margin:0;padding:0;background:var(--ds-page);}
   background:color-mix(in srgb,var(--wed-gold) 18%,#fff);
   border-color:var(--wed-gold);font-weight:600;
 }
+
 @media (min-width:768px){
   .wed-shell{padding:36px;margin:28px auto;border-radius:16px;box-shadow:0 2px 5px rgb(77 53 51 / .08),0 12px 26px rgb(77 53 51 / .06);min-height:0;}
 }
@@ -425,6 +426,20 @@ body { background: var(--ds-page); }
     gap: 6px;
 }
 
+/* latin display names: same hierarchy the arabic names had */
+.wed-names{
+  font-size:clamp(25px,7.5vw,40px);
+  letter-spacing:0.06em;
+  text-transform:uppercase;
+  line-height:1.16;
+  gap:4px;
+  direction:ltr;
+}
+.wed-names .wed-amp{font-size:0.5em;letter-spacing:0;margin:2px 0;}
+.wed-env-names{font-size:clamp(19px,6vw,25px);letter-spacing:0.09em;text-transform:uppercase;}
+.wed-seal{font-size:24px;letter-spacing:0.06em;}
+.wed-seal-amp{font-size:15px;padding-bottom:4px;}
+
 </style>
 </head>
 <body>
@@ -446,8 +461,8 @@ body { background: var(--ds-page); }
         <span class="wed-amp-latin">&amp;</span>
         <span>Menna Abo Warda</span>
       </p>
-      <button type="button" class="wed-seal" id="seal" aria-label="افتح الدعوة">
-        <span>أ</span><span class="wed-seal-amp">·</span><span>م</span>
+      <button type="button" class="wed-seal" id="seal" dir="ltr" aria-label="افتح الدعوة">
+        <span>A</span><span class="wed-seal-amp">·</span><span>M</span>
       </button>
       <p class="wed-env-hint">دوس على الختم عشان تفتح الدعوة</p>
     </div>
@@ -463,16 +478,12 @@ body { background: var(--ds-page); }
         </svg>
       </div>
       <p class="wed-kicker">دعوة فرح</p>
-      <h1 class="wed-names"><span>أحمد</span><span class="wed-amp">و</span><span>منه</span></h1>
-      <p class="wed-names-latin" dir="ltr">
-        <span>Ahmed Sameh</span><span class="wed-amp-latin">&amp;</span><span>Menna Abo Warda</span>
-      </p>
+      <h1 class="wed-names" dir="ltr"><span>Ahmed Sameh</span><span class="wed-amp">&amp;</span><span>Menna Abo Warda</span></h1>
       <p class="wed-line">بنتشرف بدعوتكم لحضور فرحنا</p>
       <div class="wed-facts">
         <p><span class="wed-fact-label">التاريخ</span> <span>٢٣ أغسطس ٢٠٢٥</span></p>
         <p><span class="wed-fact-label">المكان</span> <span class="wed-ph">[القاعة أو الفندق]</span></p>
       </div>
-      <p class="wed-note wed-names-note">اسم العيلة بالعربي لسه <span class="wed-ph">[بانتظار كتابتك]</span>، والإنجليزي مكتوب زي ما بعتّه.</p>
       <div class="wed-orn is-small" aria-hidden="true">
         <svg viewBox="0 0 120 24" width="120" height="24" fill="none" stroke="currentColor" stroke-width="1">
           <path d="M2 12h38M80 12h38"/><path d="M60 3l7 9-7 9-7-9z"/>
