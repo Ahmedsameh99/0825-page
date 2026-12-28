@@ -355,6 +355,8 @@ body { background: var(--ds-page); }
     color: var(--ds-ink-3);
     font-size: 12px;
 }
+.wed-photo.has-img { border: 0; overflow: hidden; }
+.wed-photo img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px; }
 
 @media (min-width: 768px) {
     .wed-cover, .wed-env { margin: -36px -36px 0; padding: 52px 36px 40px; }
@@ -507,11 +509,10 @@ body { background: var(--ds-page); }
     <section class="wed-section">
       <h2 class="wed-h2">صورنا</h2>
       <div class="wed-photos">
-        <div class="wed-photo"><span>[صورة ١]</span></div>
-        <div class="wed-photo"><span>[صورة ٢]</span></div>
-        <div class="wed-photo"><span>[صورة ٣]</span></div>
+        <div class="wed-photo has-img"><img src="ahmed-menna-1.webp" width="480" height="640" alt="أحمد ومنة" loading="lazy" decoding="async"></div>
+        <div class="wed-photo has-img"><img src="ahmed-menna-2.webp" width="480" height="640" alt="أحمد ومنة" loading="lazy" decoding="async"></div>
+        <div class="wed-photo has-img"><img src="ahmed-menna-3.webp" width="480" height="640" alt="أحمد ومنة" loading="lazy" decoding="async"></div>
       </div>
-      <p class="wed-note">هنا بتتحط صوركم — ابعتلي ٣ صور وأنا أظبط القص والترتيب.</p>
     </section>
 
     <section class="wed-section">
@@ -539,7 +540,7 @@ body { background: var(--ds-page); }
           <span class="wed-tale"><span class="wed-ph">[سطرين عن اليوم ده]</span></span>
         </li>
       </ol>
-      <p class="wed-note">الحكاية دي محتاجة كلامك: ابعتلي ٣ محطات ومواعيدها.</p>
+      <p class="wed-note">فاضل محطتين: ابعتلي مواعيدهم وسطرين عن كل واحدة.</p>
     </section>
 
     <section class="wed-section">
